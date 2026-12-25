@@ -1,0 +1,1880 @@
+[
+  {
+    "id": "E001",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L001",
+    "researchers": [
+      "R001",
+      "R002"
+    ],
+    "url": "http://www.cipher.risk.tsukuba.ac.jp/"
+  },
+  {
+    "id": "E002",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L002",
+    "researchers": [
+      "R003"
+    ],
+    "url": "http://www.mdl.cs.tsukuba.ac.jp/ja/"
+  },
+  {
+    "id": "E003",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L003",
+    "researchers": [
+      "R004",
+      "R005",
+      "R006",
+      "R007"
+    ],
+    "url": "http://www.osss.cs.tsukuba.ac.jp/"
+  },
+  {
+    "id": "E004",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L004",
+    "researchers": [
+      "R008",
+      "R009",
+      "R010"
+    ],
+    "url": "http://www.softlab.cs.tsukuba.ac.jp/",
+    "format": {
+      "gap": "",
+      "suffix": " "
+    }
+  },
+  {
+    "id": "E005",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L005",
+    "researchers": [
+      "R002"
+    ],
+    "url": "https://www.risk.tsukuba.ac.jp/omote-lab/"
+  },
+  {
+    "id": "E006",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L006",
+    "researchers": [
+      "R011"
+    ],
+    "url": "https://syssec.cs.tsukuba.ac.jp/wp/"
+  },
+  {
+    "id": "E007",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L007",
+    "researchers": [
+      "R012"
+    ],
+    "url": "https://www.crisec.cs.tsukuba.ac.jp/"
+  },
+  {
+    "id": "E008",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I002",
+    "unit": "L008",
+    "researchers": [
+      "R013",
+      "R014"
+    ],
+    "url": "https://tdu-isl.github.io/home/"
+  },
+  {
+    "id": "E009",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L009",
+    "researchers": [
+      "R015",
+      "R016"
+    ],
+    "url": "http://www.rs.noda.sut.ac.jp/~kanekolb/hp/mysite2/index.htm",
+    "format": {
+      "suffix": "　"
+    }
+  },
+  {
+    "id": "E010",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L010",
+    "researchers": [
+      "R017",
+      "R018"
+    ],
+    "url": "http://www.sec.ee.kagu.tus.ac.jp/"
+  },
+  {
+    "id": "E011",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I004",
+    "unit": "L011",
+    "researchers": [
+      "R019",
+      "R020",
+      "R021"
+    ],
+    "url": "http://www.research.kobe-u.ac.jp/eng-es3/"
+  },
+  {
+    "id": "E012",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I005",
+    "unit": "L012",
+    "researchers": [
+      "R022"
+    ],
+    "url": "https://windy.mind.meiji.ac.jp/"
+  },
+  {
+    "id": "E013",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I005",
+    "unit": "L013",
+    "researchers": [
+      "R023"
+    ],
+    "url": "https://www.saitolab.org/"
+  },
+  {
+    "id": "E014",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I006",
+    "unit": "L014",
+    "researchers": [
+      "R024"
+    ],
+    "url": "https://wwp.shizuoka.ac.jp/nishigaki/"
+  },
+  {
+    "id": "E015",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I006",
+    "unit": "L015",
+    "researchers": [
+      "R025"
+    ],
+    "url": "https://sec.inf.shizuoka.ac.jp/"
+  },
+  {
+    "id": "E016",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I007",
+    "unit": "L016",
+    "researchers": [
+      "R026",
+      "R027",
+      "R028"
+    ],
+    "url": "https://callisto.comlab.soft.iwate-pu.ac.jp/"
+  },
+  {
+    "id": "E017",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I008",
+    "unit": "L017",
+    "researchers": [
+      "R029"
+    ],
+    "url": "http://www.swlab.cs.okayama-u.ac.jp/lab/yamauchi/index-j.html"
+  },
+  {
+    "id": "E018",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I008",
+    "unit": "L018",
+    "researchers": [
+      "R030",
+      "R031",
+      "R032"
+    ],
+    "url": "http://isec.ec.okayama-u.ac.jp/home/index_jp.html"
+  },
+  {
+    "id": "E019",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I008",
+    "unit": "L019",
+    "researchers": [
+      "R033",
+      "R034"
+    ],
+    "url": "http://www.ec.okayama-u.ac.jp/~dist/"
+  },
+  {
+    "id": "E020",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I009",
+    "unit": "L020",
+    "researchers": [
+      "R035",
+      "R036",
+      "R037"
+    ],
+    "url": "http://www.iec.hiroshima-u.ac.jp/"
+  },
+  {
+    "id": "E021",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I010",
+    "unit": "L021",
+    "researchers": [
+      "R038",
+      "R039",
+      "R040",
+      "R041"
+    ],
+    "url": "http://inet-lab.naist.jp/about-inet-lab/"
+  },
+  {
+    "id": "E022",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I010",
+    "unit": "L022",
+    "researchers": [
+      "R042",
+      "R043",
+      "R044"
+    ],
+    "url": "http://iplab.naist.jp/"
+  },
+  {
+    "id": "E023",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I010",
+    "unit": "L023",
+    "researchers": [
+      "R045",
+      "R046",
+      "R047"
+    ],
+    "url": "http://www.iselab.jp"
+  },
+  {
+    "id": "E024",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L024",
+    "researchers": [
+      "R048"
+    ],
+    "url": "http://www.cysec.cs.ritsumei.ac.jp/"
+  },
+  {
+    "id": "E025",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L025",
+    "researchers": [
+      "R049",
+      "R050"
+    ],
+    "url": "http://www.asl.cs.ritsumei.ac.jp/"
+  },
+  {
+    "id": "E026",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I012",
+    "unit": "L026",
+    "researchers": [
+      "R051",
+      "R052",
+      "R053",
+      "R054",
+      "R055"
+    ],
+    "url": "http://ipsr.ynu.ac.jp/"
+  },
+  {
+    "id": "E027",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I012",
+    "unit": "L027",
+    "researchers": [
+      "R052"
+    ],
+    "url": "http://www.slab.ynu.ac.jp/",
+    "parent": "E026",
+    "format": {
+      "separator": "",
+      "prefix": "    * ["
+    }
+  },
+  {
+    "id": "E028",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L028",
+    "researchers": [
+      "R056"
+    ],
+    "url": "http://www.goto.info.waseda.ac.jp/index-j.html"
+  },
+  {
+    "id": "E029",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L029",
+    "researchers": [
+      "R057"
+    ],
+    "url": "http://nsl.cs.waseda.ac.jp/"
+  },
+  {
+    "id": "E030",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L030",
+    "researchers": [
+      "R058"
+    ],
+    "url": "https://sako-lab.jp/"
+  },
+  {
+    "id": "E031",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L031",
+    "researchers": [
+      "R059",
+      "R060"
+    ],
+    "url": "http://kmlab.iis.u-tokyo.ac.jp/index_j.html"
+  },
+  {
+    "id": "E032",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L032",
+    "researchers": [
+      "R061"
+    ],
+    "url": "http://www.os.ecc.u-tokyo.ac.jp/"
+  },
+  {
+    "id": "E033",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L033",
+    "researchers": [
+      "R062"
+    ],
+    "url": "https://www.sekiya-lab.info/"
+  },
+  {
+    "id": "E034",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L034",
+    "researchers": [
+      "R063",
+      "R064"
+    ],
+    "url": "http://www.yamagula.ic.i.u-tokyo.ac.jp/"
+  },
+  {
+    "id": "E035",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L035",
+    "researchers": [
+      "R065",
+      "R066"
+    ],
+    "url": "http://crypto.mist.i.u-tokyo.ac.jp/"
+  },
+  {
+    "id": "E036",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L036",
+    "researchers": [
+      "R067"
+    ],
+    "url": "https://www.iplove.net/"
+  },
+  {
+    "id": "E037",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I015",
+    "unit": "L037",
+    "researchers": [
+      "R068",
+      "R069"
+    ],
+    "url": "http://www.sec.is.kit.ac.jp/"
+  },
+  {
+    "id": "E038",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L038",
+    "researchers": [
+      "R070"
+    ],
+    "url": "http://www.nuee.nagoya-u.ac.jp/labs/tiwata/top-j.html"
+  },
+  {
+    "id": "E039",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L039",
+    "researchers": [
+      "R071",
+      "R072",
+      "R073"
+    ],
+    "url": "http://www.net.itc.nagoya-u.ac.jp/lab/"
+  },
+  {
+    "id": "E040",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I017",
+    "unit": "L040",
+    "researchers": [
+      "R074"
+    ],
+    "url": "http://www.sis.otsuma.ac.jp/i-lab/"
+  },
+  {
+    "id": "E041",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L041",
+    "researchers": [
+      "R075",
+      "R002",
+      "R076",
+      "R077",
+      "R078"
+    ],
+    "url": "http://grampus.jaist.ac.jp/miyaji-lab/index-jp.html"
+  },
+  {
+    "id": "E042",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L042",
+    "researchers": [
+      "R079",
+      "R080",
+      "R081"
+    ],
+    "url": "http://shinoda-www.jaist.ac.jp/"
+  },
+  {
+    "id": "E043",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L043",
+    "researchers": [
+      "R080"
+    ],
+    "url": "http://www.jaist.ac.jp/is/labs/chinen-lab/",
+    "parent": "E042",
+    "format": {
+      "prefix": "    - ["
+    }
+  },
+  {
+    "id": "E044",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L044",
+    "researchers": [
+      "R082"
+    ],
+    "url": "http://www.jaist.ac.jp/is/labs/beuran-lab/"
+  },
+  {
+    "id": "E045",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L045",
+    "researchers": [
+      "R083",
+      "R084"
+    ],
+    "url": "http://lab.iisec.ac.jp/~tanaka_lab/"
+  },
+  {
+    "id": "E046",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L046",
+    "researchers": [
+      "R084"
+    ],
+    "url": "http://lab.iisec.ac.jp/~hashimoto_lab/",
+    "parent": "E045",
+    "format": {
+      "separator": "",
+      "prefix": "    - ["
+    }
+  },
+  {
+    "id": "E047",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L047",
+    "researchers": [
+      "R085"
+    ],
+    "url": "http://lab.iisec.ac.jp/~goto_lab/"
+  },
+  {
+    "id": "E048",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L048",
+    "researchers": [
+      "R086"
+    ],
+    "url": "http://lab.iisec.ac.jp/~arita_lab/"
+  },
+  {
+    "id": "E049",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L049",
+    "researchers": [
+      "R087"
+    ],
+    "url": "http://lab.iisec.ac.jp/~okubo_lab/"
+  },
+  {
+    "id": "E050",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L050",
+    "researchers": [
+      "R088"
+    ],
+    "url": "http://lab.iisec.ac.jp/~sato/index.html"
+  },
+  {
+    "id": "E051",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L051",
+    "researchers": [
+      "R089"
+    ],
+    "url": "http://lab.iisec.ac.jp/~doi_lab/"
+  },
+  {
+    "id": "E052",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L052",
+    "researchers": [
+      "R090"
+    ],
+    "url": "http://lab.iisec.ac.jp/~harada_lab/"
+  },
+  {
+    "id": "E053",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L053",
+    "researchers": [
+      "R091"
+    ],
+    "url": "http://lab.iisec.ac.jp/~yuasa/lab.html"
+  },
+  {
+    "id": "E054",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L054",
+    "researchers": [
+      "R092"
+    ],
+    "url": "http://lab.iisec.ac.jp/~hayashi_lab/"
+  },
+  {
+    "id": "E055",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L055",
+    "researchers": [
+      "R093"
+    ],
+    "url": "http://lab.iisec.ac.jp/~hiromatsu_lab/"
+  },
+  {
+    "id": "E056",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L056",
+    "researchers": [
+      "R094"
+    ],
+    "url": "https://ai.iisec.ac.jp/"
+  },
+  {
+    "id": "E057",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L057",
+    "researchers": [
+      "R095"
+    ],
+    "url": "http://lab.iisec.ac.jp/~matsui_lab/"
+  },
+  {
+    "id": "E058",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L058",
+    "researchers": [
+      "R096"
+    ],
+    "url": "https://www.iisec-inaba-lab.com/"
+  },
+  {
+    "id": "E059",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L059",
+    "researchers": [
+      "R097"
+    ],
+    "url": "http://www.nm.cs.uec.ac.jp/"
+  },
+  {
+    "id": "E060",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L060",
+    "researchers": [
+      "R098",
+      "R099",
+      "R100"
+    ],
+    "url": "http://ohta-lab.jp/"
+  },
+  {
+    "id": "E061",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L061",
+    "researchers": [
+      "R099",
+      "R100"
+    ],
+    "url": "https://iw-lab.jp/",
+    "parent": "E060",
+    "format": {
+      "prefix": "    - ["
+    }
+  },
+  {
+    "id": "E062",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L062",
+    "researchers": [
+      "R101"
+    ],
+    "url": "http://sakiyama-lab.jp/"
+  },
+  {
+    "id": "E063",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L063",
+    "researchers": [
+      "R102"
+    ],
+    "url": "https://www.sugawara-lab.jp/"
+  },
+  {
+    "id": "E064",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L064",
+    "researchers": [
+      "R103"
+    ],
+    "url": "http://www.uec-li-lab.com/"
+  },
+  {
+    "id": "E065",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L065",
+    "researchers": [
+      "R104"
+    ],
+    "url": "http://www.yoshiura.hc.uec.ac.jp/cgi-bin/wiki/wiki.cgi?page=FrontPage"
+  },
+  {
+    "id": "E066",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L066",
+    "researchers": [
+      "R105"
+    ],
+    "url": "http://www.az.inf.uec.ac.jp/"
+  },
+  {
+    "id": "E067",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L067",
+    "researchers": [
+      "R106"
+    ],
+    "url": "http://www.ichino.lab.uec.ac.jp/"
+  },
+  {
+    "id": "E068",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L068",
+    "researchers": [
+      "R107",
+      "R108",
+      "R109"
+    ],
+    "url": "https://www.net.lab.uec.ac.jp/index.html"
+  },
+  {
+    "id": "E069",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I021",
+    "unit": "L069",
+    "researchers": [
+      "R110",
+      "R111"
+    ],
+    "url": "https://sites.google.com/site/koikelabo/"
+  },
+  {
+    "id": "E070",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I021",
+    "unit": "L070",
+    "researchers": [
+      "R112"
+    ],
+    "url": "http://www.security.mot.titech.ac.jp/"
+  },
+  {
+    "id": "E071",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I009",
+    "unit": "L020",
+    "researchers": [
+      "R035",
+      "R036",
+      "R037"
+    ],
+    "url": "http://www.iec.hiroshima-u.ac.jp/",
+    "duplicate_of": "E020"
+  },
+  {
+    "id": "E072",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I022",
+    "unit": "L071",
+    "researchers": [
+      "R113"
+    ],
+    "url": "http://itslab.inf.kyushu-u.ac.jp/index-j.html"
+  },
+  {
+    "id": "E073",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I022",
+    "unit": "L072",
+    "researchers": [
+      "R114",
+      "R115"
+    ],
+    "url": "https://imi.kyushu-u.ac.jp/~lmdac/index.html"
+  },
+  {
+    "id": "E074",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L073",
+    "researchers": [
+      "R116",
+      "R117",
+      "R118",
+      "R119"
+    ],
+    "url": "http://www-infosec.ist.osaka-u.ac.jp/"
+  },
+  {
+    "id": "E075",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L074",
+    "researchers": [
+      "R075",
+      "R120",
+      "R121",
+      "R122"
+    ],
+    "url": "https://cy2sec.comm.eng.osaka-u.ac.jp/miyaji-lab/index-jp.html"
+  },
+  {
+    "id": "E076",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L075",
+    "researchers": [
+      "R123"
+    ],
+    "url": "http://tama.sirt.osaka/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E077",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I024",
+    "unit": "L076",
+    "researchers": [
+      "R124",
+      "R125"
+    ],
+    "url": "http://fuee.u-fukui.ac.jp/~ics/"
+  },
+  {
+    "id": "E078",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L077",
+    "researchers": [
+      "R126",
+      "R127"
+    ],
+    "url": "http://www.aoki.ecei.tohoku.ac.jp/index-j.html"
+  },
+  {
+    "id": "E079",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L078",
+    "researchers": [
+      "R128"
+    ],
+    "url": "http://www.ns.kogakuin.ac.jp/~wwa1056/"
+  },
+  {
+    "id": "E080",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I027",
+    "unit": "L079",
+    "researchers": [
+      "R129",
+      "R130"
+    ],
+    "url": "https://security-kouza.github.io/"
+  },
+  {
+    "id": "E081",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I028",
+    "unit": "L080",
+    "researchers": [
+      "R131"
+    ],
+    "url": "http://kurosawa.cis.ibaraki.ac.jp/KuroIwa.html"
+  },
+  {
+    "id": "E082",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I028",
+    "unit": "L081",
+    "researchers": [
+      "R132"
+    ],
+    "url": "http://nenya.cis.ibaraki.ac.jp/"
+  },
+  {
+    "id": "E083",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I028",
+    "unit": "L082",
+    "researchers": [
+      "R133"
+    ],
+    "url": "https://www.yoneyama-lab.jp/"
+  },
+  {
+    "id": "E084",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I029",
+    "unit": "L083",
+    "researchers": [
+      "R134"
+    ],
+    "url": "http://research.nii.ac.jp/~iechizen/official/index.html"
+  },
+  {
+    "id": "E085",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I029",
+    "unit": "L084",
+    "researchers": [
+      "R135"
+    ],
+    "url": "http://research.nii.ac.jp/sonehara-lab/index.html"
+  },
+  {
+    "id": "E086",
+    "section": "lab_site",
+    "visible": false,
+    "institution": "I030",
+    "unit": "L085",
+    "researchers": [
+      "R136",
+      "R137",
+      "R138"
+    ],
+    "url": "http://www.nda.ac.jp/~kqcsec/"
+  },
+  {
+    "id": "E087",
+    "section": "lab_site",
+    "visible": false,
+    "institution": "I031",
+    "unit": "L086",
+    "researchers": [
+      "R139",
+      "R140",
+      "R141"
+    ],
+    "url": "http://crypto.ie.akita-u.ac.jp/"
+  },
+  {
+    "id": "E088",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L087",
+    "researchers": [
+      "R142"
+    ],
+    "url": "http://www0.info.kanagawa-u.ac.jp/~matsuo/"
+  },
+  {
+    "id": "E089",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I033",
+    "unit": "L088",
+    "researchers": [
+      "R143",
+      "R144",
+      "R145",
+      "R146",
+      "R147"
+    ],
+    "url": "http://www.sos.info.hiroshima-cu.ac.jp/"
+  },
+  {
+    "id": "E090",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I034",
+    "unit": "L089",
+    "researchers": [
+      "R148"
+    ],
+    "url": "http://nmana.kanagawa-it.ac.jp/"
+  },
+  {
+    "id": "E091",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L090",
+    "researchers": [
+      "R149",
+      "R150"
+    ],
+    "url": "http://www.sslab.ics.keio.ac.jp/"
+  },
+  {
+    "id": "E092",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L091",
+    "researchers": [
+      "R151"
+    ],
+    "url": "http://www.sasase.ics.keio.ac.jp/"
+  },
+  {
+    "id": "E093",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L092",
+    "researchers": [
+      "R152"
+    ],
+    "url": "http://lab.keioac.jp",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E094",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L093",
+    "researchers": [
+      "R153",
+      "R149",
+      "R154",
+      "R152",
+      "R155",
+      "R156",
+      "R157",
+      "R158",
+      "R159",
+      "R160",
+      "R161",
+      "R162"
+    ],
+    "url": "https://cysec-lab.keio.ac.jp/",
+    "format": {
+      "separator": "　",
+      "tab_before_title": "R160"
+    }
+  },
+  {
+    "id": "E095",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L094",
+    "researchers": [
+      "R160"
+    ],
+    "url": "https://d-trust.sfc.wide.ad.jp"
+  },
+  {
+    "id": "E096",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I036",
+    "unit": "L095",
+    "researchers": [
+      "R163",
+      "R164"
+    ],
+    "url": "https://www.ssn.nitech.ac.jp/"
+  },
+  {
+    "id": "E097",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I037",
+    "unit": "L096",
+    "researchers": [
+      "R165"
+    ],
+    "url": "https://www.facebook.com/FunTakahashiNakamuraLab/"
+  },
+  {
+    "id": "E098",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L097",
+    "researchers": [
+      "R166"
+    ],
+    "url": "http://www.ksl.ci.kyutech.ac.jp/index-j.html"
+  },
+  {
+    "id": "E099",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I039",
+    "unit": "L098",
+    "researchers": [
+      "R167"
+    ],
+    "url": "http://www2.kanazawa-it.ac.jp/senlab/"
+  },
+  {
+    "id": "E100",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L099",
+    "researchers": [
+      "R168",
+      "R169",
+      "R170",
+      "R171"
+    ],
+    "url": "http://www.keisana.ike.tottori-u.ac.jp/"
+  },
+  {
+    "id": "E101",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I041",
+    "unit": "L100",
+    "researchers": [
+      "R172"
+    ],
+    "url": "http://tochikubo-lab.jp/index.html"
+  },
+  {
+    "id": "E102",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L101",
+    "researchers": [
+      "R173"
+    ],
+    "url": "http://www.ocsl.jt.u-tokai.ac.jp/"
+  },
+  {
+    "id": "E103",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I043",
+    "unit": "L102",
+    "researchers": [
+      "R174",
+      "R175"
+    ],
+    "url": "http://www.net.cs.tuat.ac.jp/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E104",
+    "section": "lab_site",
+    "visible": false,
+    "institution": "I044",
+    "unit": "L103",
+    "researchers": [
+      "R176"
+    ],
+    "url": "http://www.ise.chuo-u.ac.jp/ise-labs/jchao-lab/",
+    "format": {
+      "separator": "　",
+      "comment_padding": " "
+    }
+  },
+  {
+    "id": "E105",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I045",
+    "unit": "L104",
+    "researchers": [
+      "R177"
+    ],
+    "url": "http://www.suzuki.sist.chukyo-u.ac.jp/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E106",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I046",
+    "unit": "L105",
+    "researchers": [
+      "R178",
+      "R120"
+    ],
+    "url": "http://iseclab.ec.t.kanazawa-u.ac.jp/ja/index.html"
+  },
+  {
+    "id": "E107",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L106",
+    "researchers": [
+      "R179"
+    ],
+    "url": "http://www.ns.kogakuin.ac.jp/~jt13557/index.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E108",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I047",
+    "unit": "L107",
+    "researchers": [
+      "R180",
+      "R181"
+    ],
+    "url": "http://www.cs.info.mie-u.ac.jp/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E109",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I048",
+    "unit": "L108",
+    "researchers": [
+      "R182"
+    ],
+    "url": "http://eus-lab1.sakura.ne.jp/",
+    "format": {
+      "suffix": " "
+    }
+  },
+  {
+    "id": "E110",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I048",
+    "unit": "L109",
+    "researchers": [
+      "R183"
+    ],
+    "url": "https://www.ai.u-hyogo.ac.jp/~isobe/",
+    "format": {
+      "suffix": " "
+    }
+  },
+  {
+    "id": "E111",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I048",
+    "unit": "L110",
+    "researchers": [
+      "R184"
+    ],
+    "url": "https://secarchlab.github.io/",
+    "format": {
+      "suffix": " "
+    }
+  },
+  {
+    "id": "E112",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I049",
+    "unit": "L111",
+    "researchers": [
+      "R185"
+    ],
+    "url": "https://kanai-lab.k.hosei.ac.jp/"
+  },
+  {
+    "id": "E113",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I050",
+    "unit": "L112",
+    "researchers": [
+      "R186"
+    ],
+    "url": "https://sites.google.com/site/imaizumilab/"
+  },
+  {
+    "id": "E114",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I051",
+    "unit": "L113",
+    "researchers": [
+      "R187"
+    ],
+    "url": "https://www.klab.is.sci.toho-u.ac.jp/",
+    "format": {
+      "no_title": true
+    }
+  },
+  {
+    "id": "E115",
+    "section": "other",
+    "visible": true,
+    "institution": "I049",
+    "unit": null,
+    "researchers": [
+      "R188"
+    ],
+    "url": "https://cis.k.hosei.ac.jp/info/faculty/computer/obana.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E116",
+    "section": "other",
+    "visible": true,
+    "institution": "I032",
+    "unit": null,
+    "researchers": [
+      "R189"
+    ],
+    "url": "http://professor.kanagawa-u.ac.jp/eng/systems/prof06.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E117",
+    "section": "other",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L114",
+    "researchers": [
+      "R190",
+      "R191"
+    ],
+    "url": "http://www.is.kanagawa-u.ac.jp/lab/cryptography.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E118",
+    "section": "other",
+    "visible": true,
+    "institution": "I037",
+    "unit": null,
+    "researchers": [
+      "R192"
+    ],
+    "url": "https://www.fun.ac.jp/faculty/shirase-masaaki",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E119",
+    "section": "other",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L115",
+    "researchers": [
+      "R193"
+    ],
+    "url": "https://www.jaist.ac.jp/areas/sn/laboratory/fujisaki.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E120",
+    "section": "other",
+    "visible": true,
+    "institution": "I052",
+    "unit": "L116",
+    "researchers": [
+      "R194"
+    ],
+    "url": "http://www.teu.ac.jp/info/lab/project/com/dep.html?id=121",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E121",
+    "section": "other",
+    "visible": true,
+    "institution": "I050",
+    "unit": null,
+    "researchers": [
+      "R195"
+    ],
+    "url": "http://researchmap.jp/m.tada",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E122",
+    "section": "other",
+    "visible": true,
+    "institution": "I053",
+    "unit": null,
+    "researchers": [
+      "R196"
+    ],
+    "url": "http://www.tsukuba-tech.ac.jp/department/hs/hs_staffs.html#OKAMOTO_TAKESHI",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E123",
+    "section": "other",
+    "visible": true,
+    "institution": "I054",
+    "unit": null,
+    "researchers": [
+      "R197"
+    ],
+    "url": "http://evaweb.u-toyama.ac.jp/html/74_ja.html"
+  },
+  {
+    "id": "E124",
+    "section": "other",
+    "visible": true,
+    "institution": "I055",
+    "unit": null,
+    "researchers": [
+      "R198"
+    ],
+    "url": "http://hue2.jm.hirosaki-u.ac.jp/html/592_ja.html"
+  },
+  {
+    "id": "E125",
+    "section": "other",
+    "visible": true,
+    "institution": "I056",
+    "unit": null,
+    "researchers": [
+      "R199"
+    ],
+    "url": "https://srhumdb.miyazaki-u.ac.jp/html/61_ja.html"
+  },
+  {
+    "id": "E126",
+    "section": "other",
+    "visible": true,
+    "institution": "I057",
+    "unit": null,
+    "researchers": [
+      "R200"
+    ],
+    "url": "http://www.kansai-u.ac.jp/Fc_inf/fm/staff/kuwakado.html"
+  },
+  {
+    "id": "E127",
+    "section": "other",
+    "visible": true,
+    "institution": "I058",
+    "unit": null,
+    "researchers": [
+      "R201"
+    ],
+    "url": "http://www.is.kyusan-u.ac.jp/~toshi/"
+  },
+  {
+    "id": "E128",
+    "section": "other",
+    "visible": true,
+    "institution": "I059",
+    "unit": null,
+    "researchers": [
+      "R202"
+    ],
+    "url": "http://soar-rd.shinshu-u.ac.jp/profile/ja.WUnUbpkh.html"
+  },
+  {
+    "id": "E129",
+    "section": "other",
+    "visible": true,
+    "institution": "I060",
+    "unit": null,
+    "researchers": [
+      "R203"
+    ],
+    "url": "https://research.dl.saga-u.ac.jp/profile/ja.0fa3191b99e2d474.html"
+  },
+  {
+    "id": "E130",
+    "section": "other",
+    "visible": true,
+    "institution": "I061",
+    "unit": "L117",
+    "researchers": [
+      "R204"
+    ],
+    "url": "http://www.sist.ac.jp/thlab/oishi.html"
+  },
+  {
+    "id": "E131",
+    "section": "other",
+    "visible": true,
+    "institution": "I062",
+    "unit": null,
+    "researchers": [
+      "R205"
+    ],
+    "url": "https://www.kitakyu-u.ac.jp/env/faculty/d-media/introduction/takashi-satoh.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E132",
+    "section": "other",
+    "visible": true,
+    "institution": "I063",
+    "unit": null,
+    "researchers": [
+      "R206"
+    ],
+    "url": "http://www.naruto-u.ac.jp/edb/researcher/2010121603552/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E133",
+    "section": "other",
+    "visible": true,
+    "institution": "I064",
+    "unit": null,
+    "researchers": [
+      "R207"
+    ],
+    "url": "http://www.takakura.com/hiroki/",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E134",
+    "section": "other",
+    "visible": true,
+    "institution": "I065",
+    "unit": "L118",
+    "researchers": [
+      "R208",
+      "R209",
+      "R210",
+      "R211",
+      "R212",
+      "R213",
+      "R214",
+      "R215",
+      "R216",
+      "R217",
+      "R218",
+      "R219",
+      "R220"
+    ],
+    "url": "http://sun.ac.jp/siebold/sec/",
+    "format": {
+      "separator": "　",
+      "gap": "",
+      "separate_line": true
+    }
+  },
+  {
+    "id": "E135",
+    "section": "other",
+    "visible": true,
+    "institution": "I066",
+    "unit": null,
+    "researchers": [
+      "R221"
+    ],
+    "url": "http://kgpublic.tsuda.ac.jp/view?l=ja&u=100000389&a2=0000001&a3=0000004&k=%E5%A4%A7%E5%A1%9A&kc=1&o=namea&pp=10&sm=affiliation&sl=ja&sp=1",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E136",
+    "section": "other",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L106",
+    "researchers": [
+      "R179"
+    ],
+    "url": "https://www.kogakuin.ac.jp/faculty/lab/info_lab147.html",
+    "format": {
+      "separator": "　",
+      "gap": ""
+    }
+  },
+  {
+    "id": "E137",
+    "section": "other",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L119",
+    "researchers": [
+      "R222"
+    ],
+    "url": "https://www.kogakuin.ac.jp/faculty/lab/info_lab148.html",
+    "format": {
+      "separator": "　",
+      "gap": ""
+    }
+  },
+  {
+    "id": "E138",
+    "section": "other",
+    "visible": true,
+    "institution": "I022",
+    "unit": null,
+    "researchers": [
+      "R223"
+    ],
+    "url": "http://www.koidelab.net/koide/koide/Welcome.html",
+    "format": {
+      "separator": "　"
+    }
+  },
+  {
+    "id": "E139",
+    "section": "other",
+    "visible": true,
+    "institution": "I067",
+    "unit": null,
+    "researchers": [
+      "R224"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/cs/post_52.html"
+  },
+  {
+    "id": "E140",
+    "section": "other",
+    "visible": true,
+    "institution": "I068",
+    "unit": null,
+    "researchers": [
+      "R225"
+    ],
+    "url": "https://campus.internet.ac.jp/faculty/teacher/tsunoo_yukiyasu?utm_campaign=DA"
+  },
+  {
+    "id": "E141",
+    "section": "other",
+    "visible": true,
+    "institution": "I069",
+    "unit": null,
+    "researchers": [
+      "R226"
+    ],
+    "url": "https://www.soka.ac.jp/faculty-profiles/naoya-torii/"
+  },
+  {
+    "id": "E142",
+    "section": "other",
+    "visible": true,
+    "institution": "I034",
+    "unit": "L120",
+    "researchers": [
+      "R227"
+    ],
+    "url": "https://www.kait.jp/ug_gr/undergrad/info_science/infoNW_com/academic/uehira.html"
+  },
+  {
+    "id": "E143",
+    "section": "other",
+    "visible": true,
+    "institution": "I034",
+    "unit": "L121",
+    "researchers": [
+      "R228"
+    ],
+    "url": "https://www.kait.jp/ug_gr/undergrad/info_science/infoNW_com/academic/okazaki.html"
+  },
+  {
+    "id": "E144",
+    "section": "other",
+    "visible": true,
+    "institution": "I034",
+    "unit": "L122",
+    "researchers": [
+      "R229"
+    ],
+    "url": "https://www.kait.jp/ug_gr/undergrad/info_science/infoNW_com/academic/okamoto.html"
+  },
+  {
+    "id": "E145",
+    "section": "other",
+    "visible": true,
+    "institution": "I070",
+    "unit": null,
+    "researchers": [
+      "R230"
+    ],
+    "url": "http://www.bunkyo.ac.jp/faculty/fac-info/information-systems/faculty/index.html"
+  },
+  {
+    "id": "E146",
+    "section": "other",
+    "visible": true,
+    "institution": "I071",
+    "unit": null,
+    "researchers": [
+      "R231"
+    ],
+    "url": "https://www.akita-pu.ac.jp/stic/souran/scholar/detail.php?id=356"
+  },
+  {
+    "id": "E147",
+    "section": "other",
+    "visible": true,
+    "institution": "I072",
+    "unit": null,
+    "researchers": [
+      "R232"
+    ],
+    "url": "http://univdb.rikkyo.ac.jp/view?l=ja&u=100002214&k=%E5%AE%89%E7%94%B0%E3%80%80%E9%9B%85%E5%93%89&kc=1&sm=keyword&sl=ja&sp=1"
+  },
+  {
+    "id": "E148",
+    "section": "other",
+    "visible": true,
+    "institution": "I016",
+    "unit": null,
+    "researchers": [
+      "R233"
+    ],
+    "url": "http://profs.provost.nagoya-u.ac.jp/view/html/100009250_ja.html"
+  },
+  {
+    "id": "E149",
+    "section": "other",
+    "visible": true,
+    "institution": "I013",
+    "unit": null,
+    "researchers": [
+      "R234"
+    ],
+    "url": "https://w-rdb.waseda.jp/html/100002901_ja.html"
+  },
+  {
+    "id": "E150",
+    "section": "other",
+    "visible": true,
+    "institution": "I073",
+    "unit": null,
+    "researchers": [
+      "R235"
+    ],
+    "url": "https://www.iag.meisei-u.ac.jp/meuhp/KgApp?resId=S001191"
+  },
+  {
+    "id": "E151",
+    "section": "other",
+    "visible": true,
+    "institution": "I074",
+    "unit": null,
+    "researchers": [
+      "R236"
+    ],
+    "url": "https://www.tmu.ac.jp/stafflist/data/a/316.html"
+  }
+]

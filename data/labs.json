@@ -1,0 +1,490 @@
+{
+  "L001": {
+    "institution": "I001",
+    "name": "暗号・情報セキュリティ研究室"
+  },
+  "L002": {
+    "institution": "I001",
+    "name": "機械学習/データマイニング研究室"
+  },
+  "L003": {
+    "institution": "I001",
+    "name": "システムソフトウェア研究室"
+  },
+  "L004": {
+    "institution": "I001",
+    "name": "ソフトウェア研究室"
+  },
+  "L005": {
+    "institution": "I001",
+    "name": "面研究室"
+  },
+  "L006": {
+    "institution": "I001",
+    "name": "システムセキュリティ研究室"
+  },
+  "L007": {
+    "institution": "I001",
+    "name": "暗号理論研究室"
+  },
+  "L008": {
+    "institution": "I002",
+    "name": "情報セキュリティ研究室"
+  },
+  "L009": {
+    "institution": "I003",
+    "name": "金子研究室"
+  },
+  "L010": {
+    "institution": "I003",
+    "name": "岩村研究室"
+  },
+  "L011": {
+    "institution": "I004",
+    "name": "情報通信研究室（ES3）"
+  },
+  "L012": {
+    "institution": "I005",
+    "name": "菊池研究室"
+  },
+  "L013": {
+    "institution": "I005",
+    "name": "情報セキュリティ研究室"
+  },
+  "L014": {
+    "institution": "I006",
+    "name": "西垣研究室"
+  },
+  "L015": {
+    "institution": "I006",
+    "name": "大木哲史研究室"
+  },
+  "L016": {
+    "institution": "I007",
+    "name": "分散システム学講座"
+  },
+  "L017": {
+    "institution": "I008",
+    "name": "山内研究室"
+  },
+  "L018": {
+    "institution": "I008",
+    "name": "野上・日下研"
+  },
+  "L019": {
+    "institution": "I008",
+    "name": "分散システム構成学研究室"
+  },
+  "L020": {
+    "institution": "I009",
+    "name": "計算機基礎学研究室"
+  },
+  "L021": {
+    "institution": "I010",
+    "name": "情報基盤システム学研究室"
+  },
+  "L022": {
+    "institution": "I010",
+    "name": "サイバーレジリエンス構成学研究室"
+  },
+  "L023": {
+    "institution": "I010",
+    "name": "情報セキュリティ工学研究室"
+  },
+  "L024": {
+    "institution": "I011",
+    "name": "サイバーセキュリティ研究室"
+  },
+  "L025": {
+    "institution": "I011",
+    "name": "毛利研究室（システムソフトウェア研究室）"
+  },
+  "L026": {
+    "institution": "I012",
+    "name": "情報・物理セキュリティ研究拠点"
+  },
+  "L027": {
+    "institution": "I012",
+    "name": "四方研究室"
+  },
+  "L028": {
+    "institution": "I013",
+    "name": "後藤研究室"
+  },
+  "L029": {
+    "institution": "I013",
+    "name": "森達哉研究室"
+  },
+  "L030": {
+    "institution": "I013",
+    "name": "佐古研究室"
+  },
+  "L031": {
+    "institution": "I014",
+    "name": "松浦研究室"
+  },
+  "L032": {
+    "institution": "I014",
+    "name": "品川研究室"
+  },
+  "L033": {
+    "institution": "I014",
+    "name": "関谷研究室"
+  },
+  "L034": {
+    "institution": "I014",
+    "name": "山口利恵研究室"
+  },
+  "L035": {
+    "institution": "I014",
+    "name": "高木研究室"
+  },
+  "L036": {
+    "institution": "I014",
+    "name": "宮本大輔研究室"
+  },
+  "L037": {
+    "institution": "I015",
+    "name": "情報セキュリティ研究室"
+  },
+  "L038": {
+    "institution": "I016",
+    "name": "情報セキュリティ研究グループ"
+  },
+  "L039": {
+    "institution": "I016",
+    "name": "村瀬・嶋田研究室"
+  },
+  "L040": {
+    "institution": "I017",
+    "name": "市村研究室"
+  },
+  "L041": {
+    "institution": "I018",
+    "name": "宮地研究室"
+  },
+  "L042": {
+    "institution": "I018",
+    "name": "篠田研究室"
+  },
+  "L043": {
+    "institution": "I018",
+    "name": "知念研究室"
+  },
+  "L044": {
+    "institution": "I018",
+    "name": "Beuran研究室"
+  },
+  "L045": {
+    "institution": "I019",
+    "name": "田中研究室"
+  },
+  "L046": {
+    "institution": "I019",
+    "name": "橋本研究室"
+  },
+  "L047": {
+    "institution": "I019",
+    "name": "後藤研究室"
+  },
+  "L048": {
+    "institution": "I019",
+    "name": "有田研究室"
+  },
+  "L049": {
+    "institution": "I019",
+    "name": "大久保研究室"
+  },
+  "L050": {
+    "institution": "I019",
+    "name": "佐藤研究室"
+  },
+  "L051": {
+    "institution": "I019",
+    "name": "土井研究室"
+  },
+  "L052": {
+    "institution": "I019",
+    "name": "原田研究室"
+  },
+  "L053": {
+    "institution": "I019",
+    "name": "湯浅研究室"
+  },
+  "L054": {
+    "institution": "I019",
+    "name": "林研究室"
+  },
+  "L055": {
+    "institution": "I019",
+    "name": "廣松研究室"
+  },
+  "L056": {
+    "institution": "I019",
+    "name": "大塚研究室"
+  },
+  "L057": {
+    "institution": "I019",
+    "name": "松井俊浩研究室"
+  },
+  "L058": {
+    "institution": "I019",
+    "name": "稲葉研究室"
+  },
+  "L059": {
+    "institution": "I020",
+    "name": "沼尾研究室"
+  },
+  "L060": {
+    "institution": "I020",
+    "name": "太田・岩本・渡邉研究室"
+  },
+  "L061": {
+    "institution": "I020",
+    "name": "岩本・渡邉研究室"
+  },
+  "L062": {
+    "institution": "I020",
+    "name": "﨑山研究室"
+  },
+  "L063": {
+    "institution": "I020",
+    "name": "菅原研究室"
+  },
+  "L064": {
+    "institution": "I020",
+    "name": "李研究室"
+  },
+  "L065": {
+    "institution": "I020",
+    "name": "吉浦・市野研究室"
+  },
+  "L066": {
+    "institution": "I020",
+    "name": "高田研究室"
+  },
+  "L067": {
+    "institution": "I020",
+    "name": "市野研究室"
+  },
+  "L068": {
+    "institution": "I020",
+    "name": "加藤・大坐畠研究室"
+  },
+  "L069": {
+    "institution": "I021",
+    "name": "小池研究室"
+  },
+  "L070": {
+    "institution": "I021",
+    "name": "尾形研究室"
+  },
+  "L071": {
+    "institution": "I022",
+    "name": "櫻井研究室"
+  },
+  "L072": {
+    "institution": "I022",
+    "name": "先進暗号数理デザイン室"
+  },
+  "L073": {
+    "institution": "I023",
+    "name": "藤原研究室"
+  },
+  "L074": {
+    "institution": "I023",
+    "name": "宮地研究室"
+  },
+  "L075": {
+    "institution": "I023",
+    "name": "情報セキュリティ　猪俣研究室"
+  },
+  "L076": {
+    "institution": "I024",
+    "name": "情報通信システム研究室"
+  },
+  "L077": {
+    "institution": "I025",
+    "name": "青木研究室"
+  },
+  "L078": {
+    "institution": "I026",
+    "name": "分散アルゴリズム研究室"
+  },
+  "L079": {
+    "institution": "I027",
+    "name": "阿部・ティブシ研究室"
+  },
+  "L080": {
+    "institution": "I028",
+    "name": "黒澤馨研究室"
+  },
+  "L081": {
+    "institution": "I028",
+    "name": "大瀧研究室"
+  },
+  "L082": {
+    "institution": "I028",
+    "name": "米山研究室"
+  },
+  "L083": {
+    "institution": "I029",
+    "name": "越前研究室"
+  },
+  "L084": {
+    "institution": "I029",
+    "name": "曽根原研究室"
+  },
+  "L085": {
+    "institution": "I030",
+    "name": "コンピュータ工学研究室"
+  },
+  "L086": {
+    "institution": "I031",
+    "name": "山村研究室"
+  },
+  "L087": {
+    "institution": "I032",
+    "name": "松尾和人研究室"
+  },
+  "L088": {
+    "institution": "I033",
+    "name": "組み込みデザイン研究室"
+  },
+  "L089": {
+    "institution": "I034",
+    "name": "マナブ研"
+  },
+  "L090": {
+    "institution": "I035",
+    "name": "河野研究室"
+  },
+  "L091": {
+    "institution": "I035",
+    "name": "笹瀬研究室"
+  },
+  "L092": {
+    "institution": "I035",
+    "name": "武田圭史研究室"
+  },
+  "L093": {
+    "institution": "I035",
+    "name": "サイバーセキュリティ研究センター"
+  },
+  "L094": {
+    "institution": "I035",
+    "name": "手塚研究室・村井合同研究室 Digital Trust"
+  },
+  "L095": {
+    "institution": "I036",
+    "name": "齋藤・掛井研究室"
+  },
+  "L096": {
+    "institution": "I037",
+    "name": "中村嘉隆研究室"
+  },
+  "L097": {
+    "institution": "I038",
+    "name": "光来研究室"
+  },
+  "L098": {
+    "institution": "I039",
+    "name": "千石靖研究室"
+  },
+  "L099": {
+    "institution": "I040",
+    "name": "社会情報システム/計算機応用研究室"
+  },
+  "L100": {
+    "institution": "I041",
+    "name": "栃窪研究室"
+  },
+  "L101": {
+    "institution": "I042",
+    "name": "大東研究室"
+  },
+  "L102": {
+    "institution": "I043",
+    "name": "山井研究室"
+  },
+  "L103": {
+    "institution": "I044",
+    "name": "趙研究室"
+  },
+  "L104": {
+    "institution": "I045",
+    "name": "インターネット崩壊研究室"
+  },
+  "L105": {
+    "institution": "I046",
+    "name": "情報セキュリティ研究室"
+  },
+  "L106": {
+    "institution": "I026",
+    "name": "セキュリティ科学研究室"
+  },
+  "L107": {
+    "institution": "I047",
+    "name": "コンピュータソフトウェア研究室"
+  },
+  "L108": {
+    "institution": "I048",
+    "name": "IoTシステム研究室"
+  },
+  "L109": {
+    "institution": "I048",
+    "name": "暗号・情報セキュリティ研究グループ"
+  },
+  "L110": {
+    "institution": "I048",
+    "name": "セキュアアーキテクチャ研究室"
+  },
+  "L111": {
+    "institution": "I049",
+    "name": "金井敦研究室"
+  },
+  "L112": {
+    "institution": "I050",
+    "name": "今泉研究室"
+  },
+  "L113": {
+    "institution": "I051",
+    "name": "金岡研究室"
+  },
+  "L114": {
+    "institution": "I032",
+    "name": "暗号システム研究室"
+  },
+  "L115": {
+    "institution": "I018",
+    "name": "藤﨑研究室"
+  },
+  "L116": {
+    "institution": "I052",
+    "name": "情報セキュリティ研究室"
+  },
+  "L117": {
+    "institution": "I061",
+    "name": "情報・物理セキュリティ研究室"
+  },
+  "L118": {
+    "institution": "I065",
+    "name": "情報セキュリティ学科"
+  },
+  "L119": {
+    "institution": "I026",
+    "name": "サイバーセキュリティ研究室"
+  },
+  "L120": {
+    "institution": "I034",
+    "name": "画像応用研究室"
+  },
+  "L121": {
+    "institution": "I034",
+    "name": "ネットワークセキュリティ研究室"
+  },
+  "L122": {
+    "institution": "I034",
+    "name": "コンピュータウイルス対策研究室"
+  }
+}
