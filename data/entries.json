@@ -6,10 +6,9 @@
     "institution": "I001",
     "unit": "L001",
     "researchers": [
-      "R001",
-      "R002"
+      "R001"
     ],
-    "url": "http://www.cipher.risk.tsukuba.ac.jp/"
+    "url": "https://www.risk.tsukuba.ac.jp/~nishide/index.html"
   },
   {
     "id": "E002",
@@ -18,9 +17,9 @@
     "institution": "I001",
     "unit": "L002",
     "researchers": [
-      "R003"
+      "R237"
     ],
-    "url": "http://www.mdl.cs.tsukuba.ac.jp/ja/"
+    "url": "https://www.mdl.cs.tsukuba.ac.jp/ja/"
   },
   {
     "id": "E003",
@@ -44,10 +43,9 @@
     "unit": "L004",
     "researchers": [
       "R008",
-      "R009",
-      "R010"
+      "R009"
     ],
-    "url": "http://www.softlab.cs.tsukuba.ac.jp/",
+    "url": "https://www.softlab.cs.tsukuba.ac.jp/members.html",
     "format": {
       "gap": "",
       "suffix": " "
@@ -60,7 +58,8 @@
     "institution": "I001",
     "unit": "L005",
     "researchers": [
-      "R002"
+      "R002",
+      "R238"
     ],
     "url": "https://www.risk.tsukuba.ac.jp/omote-lab/"
   },
@@ -120,10 +119,9 @@
     "institution": "I003",
     "unit": "L010",
     "researchers": [
-      "R017",
-      "R018"
+      "R017"
     ],
-    "url": "http://www.sec.ee.kagu.tus.ac.jp/"
+    "url": "https://www.rs.tus.ac.jp/iwamuralab/members.html"
   },
   {
     "id": "E011",
@@ -132,11 +130,11 @@
     "institution": "I004",
     "unit": "L011",
     "researchers": [
-      "R019",
       "R020",
-      "R021"
+      "R239",
+      "R019"
     ],
-    "url": "http://www.research.kobe-u.ac.jp/eng-es3/"
+    "url": "https://sites.google.com/gsuite.kobe-u.ac.jp/es3/member"
   },
   {
     "id": "E012",
@@ -214,10 +212,10 @@
     "unit": "L018",
     "researchers": [
       "R030",
-      "R031",
-      "R032"
+      "R032",
+      "R240"
     ],
-    "url": "http://isec.ec.okayama-u.ac.jp/home/index_jp.html"
+    "url": "https://isec.ec.okayama-u.ac.jp/"
   },
   {
     "id": "E019",
@@ -240,9 +238,9 @@
     "researchers": [
       "R035",
       "R036",
-      "R037"
+      "R241"
     ],
-    "url": "http://www.iec.hiroshima-u.ac.jp/"
+    "url": "https://iec.hiroshima-u.ac.jp/public/members/"
   },
   {
     "id": "E021",
@@ -252,11 +250,9 @@
     "unit": "L021",
     "researchers": [
       "R038",
-      "R039",
-      "R040",
-      "R041"
+      "R242"
     ],
-    "url": "http://inet-lab.naist.jp/about-inet-lab/"
+    "url": "http://inet-lab.naist.jp/"
   },
   {
     "id": "E022",
@@ -267,9 +263,9 @@
     "researchers": [
       "R042",
       "R043",
-      "R044"
+      "R243"
     ],
-    "url": "http://iplab.naist.jp/"
+    "url": "https://iplab.naist.jp/"
   },
   {
     "id": "E023",
@@ -280,9 +276,10 @@
     "researchers": [
       "R045",
       "R046",
-      "R047"
+      "R244",
+      "R245"
     ],
-    "url": "http://www.iselab.jp"
+    "url": "https://www.iselab.jp/member.html"
   },
   {
     "id": "E024",
@@ -302,10 +299,9 @@
     "institution": "I011",
     "unit": "L025",
     "researchers": [
-      "R049",
-      "R050"
+      "R049"
     ],
-    "url": "http://www.asl.cs.ritsumei.ac.jp/"
+    "url": "https://www.asl.cs.ritsumei.ac.jp/%E3%83%A1%E3%83%B3%E3%83%90"
   },
   {
     "id": "E026",
@@ -379,9 +375,9 @@
     "unit": "L031",
     "researchers": [
       "R059",
-      "R060"
+      "R246"
     ],
-    "url": "http://kmlab.iis.u-tokyo.ac.jp/index_j.html"
+    "url": "https://kmlab.iis.u-tokyo.ac.jp/members_j.html"
   },
   {
     "id": "E032",
@@ -413,9 +409,12 @@
     "unit": "L034",
     "researchers": [
       "R063",
-      "R064"
+      "R064",
+      "R247",
+      "R248",
+      "R249"
     ],
-    "url": "http://www.yamagula.ic.i.u-tokyo.ac.jp/"
+    "url": "https://www.yamagula.ic.i.u-tokyo.ac.jp/members.html"
   },
   {
     "id": "E035",
@@ -425,9 +424,10 @@
     "unit": "L035",
     "researchers": [
       "R065",
-      "R066"
+      "R250",
+      "R251"
     ],
-    "url": "http://crypto.mist.i.u-tokyo.ac.jp/"
+    "url": "https://crypto.mist.i.u-tokyo.ac.jp/"
   },
   {
     "id": "E036",
@@ -470,11 +470,9 @@
     "institution": "I016",
     "unit": "L039",
     "researchers": [
-      "R071",
-      "R072",
-      "R073"
+      "R072"
     ],
-    "url": "http://www.net.itc.nagoya-u.ac.jp/lab/"
+    "url": "https://www.net.itc.nagoya-u.ac.jp/lab/"
   },
   {
     "id": "E040",
@@ -490,7 +488,7 @@
   {
     "id": "E041",
     "section": "lab_site",
-    "visible": true,
+    "visible": false,
     "institution": "I018",
     "unit": "L041",
     "researchers": [
@@ -509,11 +507,11 @@
     "institution": "I018",
     "unit": "L042",
     "researchers": [
+      "R081",
       "R079",
-      "R080",
-      "R081"
+      "R252"
     ],
-    "url": "http://shinoda-www.jaist.ac.jp/"
+    "url": "https://shinoda-www.jaist.ac.jp/index.html.ja"
   },
   {
     "id": "E043",
@@ -524,11 +522,7 @@
     "researchers": [
       "R080"
     ],
-    "url": "http://www.jaist.ac.jp/is/labs/chinen-lab/",
-    "parent": "E042",
-    "format": {
-      "prefix": "    - ["
-    }
+    "url": "http://www.jaist.ac.jp/is/labs/chinen-lab/"
   },
   {
     "id": "E044",
@@ -715,7 +709,7 @@
   {
     "id": "E060",
     "section": "lab_site",
-    "visible": true,
+    "visible": false,
     "institution": "I020",
     "unit": "L060",
     "researchers": [
@@ -735,11 +729,7 @@
       "R099",
       "R100"
     ],
-    "url": "https://iw-lab.jp/",
-    "parent": "E060",
-    "format": {
-      "prefix": "    - ["
-    }
+    "url": "https://iw-lab.jp/"
   },
   {
     "id": "E062",
@@ -814,11 +804,10 @@
     "institution": "I020",
     "unit": "L068",
     "researchers": [
-      "R107",
       "R108",
       "R109"
     ],
-    "url": "https://www.net.lab.uec.ac.jp/index.html"
+    "url": "https://www.net.lab.uec.ac.jp/"
   },
   {
     "id": "E069",
@@ -844,9 +833,20 @@
     "url": "http://www.security.mot.titech.ac.jp/"
   },
   {
-    "id": "E071",
+    "id": "E152",
     "section": "lab_site",
     "visible": true,
+    "institution": "I075",
+    "unit": "L123",
+    "researchers": [
+      "R003"
+    ],
+    "url": "https://mdl.comp.isct.ac.jp/"
+  },
+  {
+    "id": "E071",
+    "section": "lab_site",
+    "visible": false,
     "institution": "I009",
     "unit": "L020",
     "researchers": [
@@ -902,9 +902,8 @@
     "unit": "L074",
     "researchers": [
       "R075",
-      "R120",
-      "R121",
-      "R122"
+      "R122",
+      "R253"
     ],
     "url": "https://cy2sec.comm.eng.osaka-u.ac.jp/miyaji-lab/index-jp.html"
   },
@@ -942,9 +941,10 @@
     "unit": "L077",
     "researchers": [
       "R126",
-      "R127"
+      "R127",
+      "R254"
     ],
-    "url": "http://www.aoki.ecei.tohoku.ac.jp/index-j.html"
+    "url": "https://www.aoki.ecei.tohoku.ac.jp/members/"
   },
   {
     "id": "E079",
@@ -1069,12 +1069,11 @@
     "unit": "L088",
     "researchers": [
       "R143",
-      "R144",
       "R145",
       "R146",
       "R147"
     ],
-    "url": "http://www.sos.info.hiroshima-cu.ac.jp/"
+    "url": "https://mail.sos.info.hiroshima-cu.ac.jp/"
   },
   {
     "id": "E090",
@@ -1127,7 +1126,7 @@
   {
     "id": "E094",
     "section": "lab_site",
-    "visible": true,
+    "visible": false,
     "institution": "I035",
     "unit": "L093",
     "researchers": [
@@ -1213,12 +1212,11 @@
     "institution": "I040",
     "unit": "L099",
     "researchers": [
-      "R168",
       "R169",
       "R170",
-      "R171"
+      "R255"
     ],
-    "url": "http://www.keisana.ike.tottori-u.ac.jp/"
+    "url": "https://www.keisana.eecs.tottori-u.ac.jp/?Member="
   },
   {
     "id": "E101",
@@ -1250,9 +1248,9 @@
     "unit": "L102",
     "researchers": [
       "R174",
-      "R175"
+      "R256"
     ],
-    "url": "http://www.net.cs.tuat.ac.jp/",
+    "url": "https://www.net.cs.tuat.ac.jp/member/",
     "format": {
       "separator": "　"
     }
@@ -1294,9 +1292,9 @@
     "unit": "L105",
     "researchers": [
       "R178",
-      "R120"
+      "R257"
     ],
-    "url": "http://iseclab.ec.t.kanazawa-u.ac.jp/ja/index.html"
+    "url": "https://iseclab.ec.t.kanazawa-u.ac.jp/ja/member.html"
   },
   {
     "id": "E107",
@@ -1655,21 +1653,21 @@
     "institution": "I065",
     "unit": "L118",
     "researchers": [
-      "R208",
-      "R209",
-      "R210",
-      "R211",
-      "R212",
-      "R213",
-      "R214",
+      "R258",
+      "R259",
       "R215",
-      "R216",
-      "R217",
-      "R218",
+      "R220",
       "R219",
-      "R220"
+      "R260",
+      "R261",
+      "R218",
+      "R216",
+      "R262",
+      "R217",
+      "R263",
+      "R264"
     ],
-    "url": "http://sun.ac.jp/siebold/sec/",
+    "url": "https://www.sun.ac.jp/security/instructor/",
     "format": {
       "separator": "　",
       "gap": "",
