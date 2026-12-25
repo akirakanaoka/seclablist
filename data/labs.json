@@ -490,5 +490,97 @@
   "L123": {
     "institution": "I075",
     "name": "佐久間研究室"
+  },
+  "L124": {
+    "institution": "I003",
+    "name": "五十嵐研究室"
+  },
+  "L125": {
+    "institution": "I007",
+    "name": "ビスタ研究室"
+  },
+  "L126": {
+    "institution": "I012",
+    "name": "吉岡・佐々木研究室"
+  },
+  "L127": {
+    "institution": "I076",
+    "name": "橋本正樹研究室"
+  },
+  "L128": {
+    "institution": "I020",
+    "name": "﨑山・李・宮原研究室"
+  },
+  "L129": {
+    "institution": "I075",
+    "name": "小池研究室"
+  },
+  "L130": {
+    "institution": "I075",
+    "name": "尾形研究室"
+  },
+  "L131": {
+    "institution": "I023",
+    "name": "猪俣研究室"
+  },
+  "L132": {
+    "institution": "I064",
+    "name": "越前研究室"
+  },
+  "L133": {
+    "institution": "I023",
+    "name": "五十部研究室"
+  },
+  "L134": {
+    "institution": "I075",
+    "name": "セキュアアーキテクチャ研究室"
+  },
+  "L135": {
+    "institution": "I051",
+    "name": "ユーザブルセキュリティ研究室"
+  },
+  "L136": {
+    "institution": "I018",
+    "name": "暗号と情報セキュリティ研究室"
+  },
+  "L137": {
+    "institution": "I052",
+    "name": "情報セキュリティ研究室（宇田研究室）"
+  },
+  "L138": {
+    "institution": "I022",
+    "name": "情報システムセキュリティ研究室"
+  },
+  "L139": {
+    "institution": "I067",
+    "name": "情報セキュリティ研究室"
+  },
+  "L140": {
+    "institution": "I071",
+    "name": "サイバーフィジカルシステム研究室"
+  },
+  "L141": {
+    "institution": "I007",
+    "name": "小倉研究室"
+  },
+  "L142": {
+    "institution": "I025",
+    "name": "情報セキュリティ論講座"
+  },
+  "L143": {
+    "institution": "I082",
+    "name": "高野研究室"
+  },
+  "L144": {
+    "institution": "I010",
+    "name": "パーベイシブ・インテリジェンス研究室"
+  },
+  "L145": {
+    "institution": "I084",
+    "name": "工藤桃成研究室"
+  },
+  "L146": {
+    "institution": "I075",
+    "name": "安永研究室"
   }
 }
