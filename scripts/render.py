@@ -36,7 +36,7 @@ def render():
             if lab['institution'] != inst:
                 raise ValueError(eid)
             label += lab['name']
-            if not f.get('separate_line'):
+            if not f.get('separate_line') and not f.get('omit_researcher_names'):
                 label += f.get('gap', '　') + '（' + names + '）'
         else:
             label += names
