@@ -582,5 +582,117 @@
   "L146": {
     "institution": "I075",
     "name": "安永研究室"
+  },
+  "L147": {
+    "institution": "I085",
+    "name": "基盤ソフトウェア工学研究室"
+  },
+  "L148": {
+    "institution": "I027",
+    "name": "集積システム工学講座 集積コンピューティング分野（橋本研究室）"
+  },
+  "L149": {
+    "institution": "I086",
+    "name": "情報セキュリティ研究室"
+  },
+  "L150": {
+    "institution": "I033",
+    "name": "先端ネットワーク・セキュリティグループ"
+  },
+  "L151": {
+    "institution": "I019",
+    "name": "須崎研究室"
+  },
+  "L152": {
+    "institution": "I059",
+    "name": "岡崎研究室"
+  },
+  "L153": {
+    "institution": "I050",
+    "name": "今泉研究室"
+  },
+  "L154": {
+    "institution": "I069",
+    "name": "金子研究室"
+  },
+  "L155": {
+    "institution": "I013",
+    "name": "戸川研究室"
+  },
+  "L156": {
+    "institution": "I023",
+    "name": "澤田・杉本研究室（機械情報システム制御学領域）"
+  },
+  "L157": {
+    "institution": "I023",
+    "name": "先進ネットワークアーキテクチャ講座"
+  },
+  "L158": {
+    "institution": "I001",
+    "name": "暗号・パズル・ゲーム研究室"
+  },
+  "L159": {
+    "institution": "I075",
+    "name": "田中研究室"
+  },
+  "L160": {
+    "institution": "I074",
+    "name": "酒井和哉研究室"
+  },
+  "L161": {
+    "institution": "I003",
+    "name": "藤沢研究室"
+  },
+  "L162": {
+    "institution": "I025",
+    "name": "暗号プロトコル論"
+  },
+  "L163": {
+    "institution": "I025",
+    "name": "環境調和型セキュア情報システム研究室"
+  },
+  "L164": {
+    "institution": "I030",
+    "name": "サイバーセキュリティ講座"
+  },
+  "L165": {
+    "institution": "I093",
+    "name": "ネットワークインテリジェンス研究室"
+  },
+  "L166": {
+    "institution": "I093",
+    "name": "Security Infrastructure for AI Society Laboratories（SIAS Laboratories）"
+  },
+  "L167": {
+    "institution": "I011",
+    "name": "ネットワークLSI研究室"
+  },
+  "L168": {
+    "institution": "I011",
+    "name": "暗号応用研究室"
+  },
+  "L169": {
+    "institution": "I011",
+    "name": "先進計算機システム研究室"
+  },
+  "L170": {
+    "institution": "I094",
+    "name": "ネットワークセキュリティ研究室"
+  },
+  "L171": {
+    "institution": "I095",
+    "name": "小口研究室"
+  },
+  "L172": {
+    "institution": "I009",
+    "name": "先端ネットワーク研究室"
+  },
+  "L173": {
+    "institution": "I023",
+    "name": "情報流通プラットフォーム講座"
+  },
+  "L174": {
+    "institution": "I011",
+    "name": "Ritsumeikan Information Security Lab"
   }
 }

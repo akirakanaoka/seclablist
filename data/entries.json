@@ -1985,5 +1985,466 @@
       "R055"
     ],
     "url": "https://er-web.ynu.ac.jp/html/YOSHIDA_Naoki/ja.html"
+  },
+  {
+    "id": "E164",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I085",
+    "unit": "L147",
+    "researchers": [
+      "R292"
+    ],
+    "url": "https://www-sse.c.oka-pu.ac.jp/member/"
+  },
+  {
+    "id": "E165",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I027",
+    "unit": "L148",
+    "researchers": [
+      "R293",
+      "R294",
+      "R295"
+    ],
+    "url": "https://vlsi.cce.i.kyoto-u.ac.jp/%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC"
+  },
+  {
+    "id": "E166",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L149",
+    "researchers": [
+      "R296"
+    ],
+    "url": "https://sites.google.com/gunma-u.ac.jp/kchida/"
+  },
+  {
+    "id": "E167",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I033",
+    "unit": "L150",
+    "researchers": [
+      "R297",
+      "R298",
+      "R299",
+      "R300"
+    ],
+    "url": "https://www.netsci.info.hiroshima-cu.ac.jp/"
+  },
+  {
+    "id": "E168",
+    "section": "other",
+    "visible": true,
+    "institution": "I009",
+    "unit": null,
+    "researchers": [
+      "R301"
+    ],
+    "url": "https://seeds.office.hiroshima-u.ac.jp/profile/ja.9feb09c1253dc685520e17560c007669.html"
+  },
+  {
+    "id": "E169",
+    "section": "other",
+    "visible": true,
+    "institution": "I087",
+    "unit": null,
+    "researchers": [
+      "R302"
+    ],
+    "url": "https://www.hannan-u.ac.jp/doctor/i_info-science/matsuda/n5fenj000002lis4.html"
+  },
+  {
+    "id": "E170",
+    "section": "other",
+    "visible": true,
+    "institution": "I088",
+    "unit": null,
+    "researchers": [
+      "R303"
+    ],
+    "url": "https://www.josai.ac.jp/~tkmrtshk/"
+  },
+  {
+    "id": "E171",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L151",
+    "researchers": [
+      "R304"
+    ],
+    "url": "https://iisec-suzaki.github.io/member.html"
+  },
+  {
+    "id": "E172",
+    "section": "other",
+    "visible": true,
+    "institution": "I059",
+    "unit": "L152",
+    "researchers": [
+      "R305"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/eict/introduction/teacher/post-36.php"
+  },
+  {
+    "id": "E173",
+    "section": "other",
+    "visible": true,
+    "institution": "I089",
+    "unit": null,
+    "researchers": [
+      "R306"
+    ],
+    "url": "https://www.lib.chibatech.ac.jp/cithp/KgApp?resId=S000534"
+  },
+  {
+    "id": "E174",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I050",
+    "unit": "L153",
+    "researchers": [
+      "R307"
+    ],
+    "url": "https://msp.chiba-u.net/member_lab/"
+  },
+  {
+    "id": "E175",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I069",
+    "unit": "L154",
+    "researchers": [
+      "R308"
+    ],
+    "url": "https://www.kanekolab.com/member.html"
+  },
+  {
+    "id": "E176",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L155",
+    "researchers": [
+      "R309",
+      "R310",
+      "R311",
+      "R312"
+    ],
+    "url": "https://www.togawa.cs.waseda.ac.jp/member.html"
+  },
+  {
+    "id": "E177",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L156",
+    "researchers": [
+      "R313",
+      "R314",
+      "R315",
+      "R316",
+      "R317"
+    ],
+    "url": "https://www-misc-mech.eng.osaka-u.ac.jp/"
+  },
+  {
+    "id": "E178",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L157",
+    "researchers": [
+      "R318",
+      "R319",
+      "R320"
+    ],
+    "url": "https://www-hasegawa.ist.osaka-u.ac.jp/member.html"
+  },
+  {
+    "id": "E179",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L158",
+    "researchers": [
+      "R321"
+    ],
+    "url": "https://www.cs.tsukuba.ac.jp/~shinagawa/index.html"
+  },
+  {
+    "id": "E180",
+    "section": "other",
+    "visible": true,
+    "institution": "I090",
+    "unit": null,
+    "researchers": [
+      "R265"
+    ],
+    "url": "https://www.idsci.nagasaki-u.ac.jp/research/faculty-list/staff11"
+  },
+  {
+    "id": "E181",
+    "section": "other",
+    "visible": true,
+    "institution": "I042",
+    "unit": null,
+    "researchers": [
+      "R322"
+    ],
+    "url": "https://www.u-tokai.ac.jp/facultyguide/faculty/6324/"
+  },
+  {
+    "id": "E182",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L159",
+    "researchers": [
+      "R323",
+      "R324",
+      "R325",
+      "R326",
+      "R327",
+      "R328",
+      "R329",
+      "R330",
+      "R331",
+      "R332"
+    ],
+    "url": "https://sites.google.com/view/tanaka-lab-isct/member"
+  },
+  {
+    "id": "E183",
+    "section": "other",
+    "visible": true,
+    "institution": "I002",
+    "unit": null,
+    "researchers": [
+      "R333"
+    ],
+    "url": "https://ra-data.dendai.ac.jp/tduhp/KgApp/k03/resid/S000252"
+  },
+  {
+    "id": "E184",
+    "section": "other",
+    "visible": true,
+    "institution": "I074",
+    "unit": "L160",
+    "researchers": [
+      "R334"
+    ],
+    "url": "https://cs.sd.tmu.ac.jp/staffs/staff_sakaikazuya.html"
+  },
+  {
+    "id": "E185",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L161",
+    "researchers": [
+      "R335"
+    ],
+    "url": "https://sites.google.com/view/fujisawalab/members"
+  },
+  {
+    "id": "E186",
+    "section": "other",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L162",
+    "researchers": [
+      "R336"
+    ],
+    "url": "https://www.is.tohoku.ac.jp/jp/laboratory/list_dept/d15.html"
+  },
+  {
+    "id": "E187",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L163",
+    "researchers": [
+      "R337",
+      "R338"
+    ],
+    "url": "https://www.ecsis.riec.tohoku.ac.jp/members"
+  },
+  {
+    "id": "E188",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": null,
+    "researchers": [
+      "R339"
+    ],
+    "url": "https://search.adb.fukushima-u.ac.jp/fkshp/KgApp/k03/resid/S002134"
+  },
+  {
+    "id": "E189",
+    "section": "other",
+    "visible": true,
+    "institution": "I030",
+    "unit": "L164",
+    "researchers": [
+      "R340",
+      "R341"
+    ],
+    "url": "https://www.nda.ac.jp/cs/1f41ee20465e809c81facfe146572247.html"
+  },
+  {
+    "id": "E190",
+    "section": "other",
+    "visible": true,
+    "institution": "I092",
+    "unit": null,
+    "researchers": [
+      "R342"
+    ],
+    "url": "https://gyoseki.hus.ac.jp/hushp/KgApp/k03/resid/S001656"
+  },
+  {
+    "id": "E191",
+    "section": "other",
+    "visible": true,
+    "institution": "I093",
+    "unit": "L165",
+    "researchers": [
+      "R343"
+    ],
+    "url": "https://www.ie.meijo-u.ac.jp/lab/ryo_kurachi/"
+  },
+  {
+    "id": "E192",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I093",
+    "unit": "L166",
+    "researchers": [
+      "R344",
+      "R345",
+      "R346"
+    ],
+    "url": "https://www1.meijo-u.ac.jp/~siaslabs/"
+  },
+  {
+    "id": "E193",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L167",
+    "researchers": [
+      "R347"
+    ],
+    "url": "https://www.ritsumei.ac.jp/se/re/fujinolab/member.html"
+  },
+  {
+    "id": "E194",
+    "section": "other",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L168",
+    "researchers": [
+      "R348",
+      "R349"
+    ],
+    "url": "https://www.ritsumei.ac.jp/ise/assets/file/publication/publication-lab2026j.pdf#page=6"
+  },
+  {
+    "id": "E195",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L169",
+    "researchers": [
+      "R350",
+      "R351"
+    ],
+    "url": "https://asg-rits.org/members/"
+  },
+  {
+    "id": "E196",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I094",
+    "unit": "L170",
+    "researchers": [
+      "R352"
+    ],
+    "url": "https://secsyslab.github.io/welcome/member.html"
+  },
+  {
+    "id": "E197",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L171",
+    "researchers": [
+      "R353"
+    ],
+    "url": "https://www.is.ocha.ac.jp/~oguchi_lab/"
+  },
+  {
+    "id": "E198",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I009",
+    "unit": "L172",
+    "researchers": [
+      "R354",
+      "R355",
+      "R356",
+      "R357"
+    ],
+    "url": "https://net.hiroshima-u.ac.jp/advnet/"
+  },
+  {
+    "id": "E199",
+    "section": "other",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L173",
+    "researchers": [
+      "R358"
+    ],
+    "url": "https://www.ist.osaka-u.ac.jp/japanese/researcher/detail.php?id=110"
+  },
+  {
+    "id": "E200",
+    "section": "other",
+    "visible": true,
+    "institution": "I075",
+    "unit": null,
+    "researchers": [
+      "R359"
+    ],
+    "url": "https://strdb.s.isct.ac.jp/html/100001451_ja.html"
+  },
+  {
+    "id": "E201",
+    "section": "other",
+    "visible": true,
+    "institution": "I009",
+    "unit": null,
+    "researchers": [
+      "R360"
+    ],
+    "url": "https://seeds.office.hiroshima-u.ac.jp/profile/ja.ce92cc443caa9ed9520e17560c007669.html"
+  },
+  {
+    "id": "E202",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L174",
+    "researchers": [
+      "R361"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~amin-mk/people.html"
   }
 ]
