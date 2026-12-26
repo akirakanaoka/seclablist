@@ -694,5 +694,21 @@
   "L174": {
     "institution": "I011",
     "name": "Ritsumeikan Information Security Lab"
+  },
+  "L175": {
+    "institution": "I074",
+    "name": "千葉大紀研究室"
+  },
+  "L176": {
+    "institution": "I096",
+    "name": "満永研究室"
+  },
+  "L177": {
+    "institution": "I097",
+    "name": "井上研究室"
+  },
+  "L178": {
+    "institution": "I098",
+    "name": "サイバネティクス研究室"
   }
 }

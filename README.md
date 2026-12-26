@@ -2,9 +2,9 @@
 
 国内の大学・大学院・研究機関で、情報セキュリティやプライバシーに関する研究を行う研究室・教員の一覧です。大学・大学院でこれらの分野を学びたい、研究したい方にもご活用いただけます。
 
-**掲載機関：89機関 ／ 掲載項目：178件 ／ 氏名掲載教員：295名（重複除外）**
+**掲載機関：92機関 ／ 掲載項目：182件 ／ 氏名掲載教員：299名（重複除外）**
 
-最終更新日：2026-12-25
+最終更新日：2026-12-26
 
 **大学・研究機関名から探す：** [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
@@ -105,6 +105,10 @@
 
 - [情報セキュリティ研究室（稲葉宏幸先生）](https://www.sec.is.kit.ac.jp/)
 
+### 京都産業大学
+
+- [井上研究室（井上博之先生）](https://seclab.kyoto-su.ac.jp/)
+
 ### 京都大学
 
 - [阿部・ティブシ研究室](https://security-kouza.github.io/)
@@ -113,6 +117,10 @@
 ### 京都橘大学
 
 - [中村嘉隆先生](https://kenkyu.tachibana-u.ac.jp/ktuhp/KgApp?resId=S000304)〔教員紹介等〕
+
+### 近畿大学
+
+- [サイバネティクス研究室（柏崎礼生先生）](https://sites.google.com/view/bernelab)
 
 ### 群馬大学
 
@@ -238,7 +246,7 @@
 ### 東海大学
 
 - [大東研究室（大東俊博先生）](https://ohigashi-lab.github.io/)
-- [柿崎淑郎先生](https://www.u-tokai.ac.jp/facultyguide/faculty/6324/)〔教員紹介等〕
+- [柿崎淑郎先生](https://www.kkzk-lab.com/)〔教員紹介等〕
 
 ### 東京科学大学
 
@@ -278,6 +286,7 @@
 
 ### 東京都立大学
 
+- [千葉大紀研究室（千葉大紀先生）](https://dcl.fpark.tmu.ac.jp/)
 - [内山成憲先生](https://www.tmu.ac.jp/stafflist/data/a/316.html)〔教員紹介等〕
 - [酒井和哉研究室（酒井和哉先生）](https://cs.sd.tmu.ac.jp/staffs/staff_sakaikazuya.html)〔教員紹介等〕
 
@@ -301,6 +310,10 @@
 - [情報セキュリティ論講座（栗林稔先生、酒井正夫先生、磯辺秀司先生、小泉英介先生、張彰先生）](https://www.isl.is.tohoku.ac.jp/front_page/members/)
 - [環境調和型セキュア情報システム研究室（本間尚文先生、伊東燦先生）](https://www.ecsis.riec.tohoku.ac.jp/members)
 - [暗号プロトコル論（水木敬明先生）](https://www.is.tohoku.ac.jp/jp/laboratory/list_dept/d15.html)〔教員紹介等〕
+
+### 東洋大学
+
+- [満永研究室（満永拓邦先生）](https://www.toyo.ac.jp/staff/79262.html)〔教員紹介等〕
 
 ### 鳥取大学
 
