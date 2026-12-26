@@ -2196,7 +2196,7 @@
     "researchers": [
       "R322"
     ],
-    "url": "https://www.u-tokai.ac.jp/facultyguide/faculty/6324/"
+    "url": "https://www.kkzk-lab.com/"
   },
   {
     "id": "E182",
@@ -2446,5 +2446,49 @@
       "R361"
     ],
     "url": "https://www.ritsumei.ac.jp/~amin-mk/people.html"
+  },
+  {
+    "id": "E203",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I074",
+    "unit": "L175",
+    "researchers": [
+      "R362"
+    ],
+    "url": "https://dcl.fpark.tmu.ac.jp/"
+  },
+  {
+    "id": "E204",
+    "section": "other",
+    "visible": true,
+    "institution": "I096",
+    "unit": "L176",
+    "researchers": [
+      "R363"
+    ],
+    "url": "https://www.toyo.ac.jp/staff/79262.html"
+  },
+  {
+    "id": "E205",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L177",
+    "researchers": [
+      "R364"
+    ],
+    "url": "https://seclab.kyoto-su.ac.jp/"
+  },
+  {
+    "id": "E206",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I098",
+    "unit": "L178",
+    "researchers": [
+      "R365"
+    ],
+    "url": "https://sites.google.com/view/bernelab"
   }
 ]
